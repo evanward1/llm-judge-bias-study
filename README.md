@@ -43,4 +43,4 @@ python fetch_data.py
 ./run_judges.sh   # runs the three judges (about 2 hours on 2 CPU cores)
 python analyze.py # writes results/summary.json
 ```
-Raw per-pair scores: `results/*.json`.
+Per-pair scores (question id, model pair, human label, judge margins in both orders, answer lengths; answer text omitted for size): `results/*.json`. These are produced by `judge_study.py` and then stripped of answer text; `analyze.py` needs the full files, so re-run to regenerate `summary.json`.
